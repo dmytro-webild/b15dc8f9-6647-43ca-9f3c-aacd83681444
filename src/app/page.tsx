@@ -106,11 +106,11 @@ export default function LandingPage() {
       description="We bridge the gap between complex AI technology and everyday business efficiency. Our mission is to scale your operations through custom code and intelligent automation."
       metrics={[
         {
-          value: "100+",          title: "Projects Delivered"},
+          value: "25",          title: "Projects"},
         {
-          value: "50+",          title: "AI Solutions Deployed"},
+          value: "20+",          title: "Clients"},
         {
-          value: "24/7",          title: "Service Availability"},
+          value: "20+",          title: "Developers"},
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png?_wi=2"
       mediaAnimation="slide-up"
