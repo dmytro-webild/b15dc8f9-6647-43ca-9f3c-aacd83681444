@@ -61,7 +61,7 @@ export default function LandingPage() {
           handle: "@hux",
           testimonial: "Transformed our workflow completely.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/a-futuristic-ai-powered-interface-showin-1777482995825-b778358c.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/a-futuristic-ai-powered-interface-showin-1777482995825-b778358c.png?_wi=1",
           imageAlt: "A futuristic AI-powered interface showing complex data networks with deep blue and black backgrounds",
         },
         {
@@ -69,7 +69,7 @@ export default function LandingPage() {
           handle: "@hux",
           testimonial: "AI receptionist is a game changer.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png?_wi=1",
           imageAlt: "A futuristic AI-powered interface showing complex data networks with deep blue and black backgrounds",
         },
         {
@@ -77,7 +77,7 @@ export default function LandingPage() {
           handle: "@hux",
           testimonial: "Professional and fast development.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/web-development-interface-clean-code-blo-1777483014734-776ba19c.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/web-development-interface-clean-code-blo-1777483014734-776ba19c.png?_wi=1",
           imageAlt: "A futuristic AI-powered interface showing complex data networks with deep blue and black backgrounds",
         },
         {
@@ -85,7 +85,7 @@ export default function LandingPage() {
           handle: "@hux",
           testimonial: "Highly recommended for AI automation.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/ai-virtual-assistant-conceptual-design-r-1777483044796-b0ab6d9e.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/ai-virtual-assistant-conceptual-design-r-1777483044796-b0ab6d9e.png?_wi=1",
           imageAlt: "A futuristic AI-powered interface showing complex data networks with deep blue and black backgrounds",
         },
         {
@@ -93,7 +93,7 @@ export default function LandingPage() {
           handle: "@hux",
           testimonial: "Reliable and smart solutions.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/automation-dashboard-with-gear-icons-and-1777483052398-010695db.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/automation-dashboard-with-gear-icons-and-1777483052398-010695db.png?_wi=1",
           imageAlt: "A futuristic AI-powered interface showing complex data networks with deep blue and black backgrounds",
         },
       ]}
@@ -103,7 +103,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/a-futuristic-ai-powered-interface-showin-1777482995825-b778358c.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/a-futuristic-ai-powered-interface-showin-1777482995825-b778358c.png?_wi=2"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -171,7 +171,7 @@ export default function LandingPage() {
           title: "Service Availability",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png?_wi=2"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -189,13 +189,13 @@ export default function LandingPage() {
           icon: Code,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/web-development-interface-clean-code-blo-1777483014734-776ba19c.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/web-development-interface-clean-code-blo-1777483014734-776ba19c.png?_wi=2",
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/web-development-interface-clean-code-blo-1777483077324-6cac9099.png",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/a-futuristic-ai-powered-interface-showin-1777482995825-b778358c.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/a-futuristic-ai-powered-interface-showin-1777482995825-b778358c.png?_wi=3",
           imageAlt: "Web development interface, clean code blocks, responsive layouts with glowing blue UI highlights. Pr",
         },
         {
@@ -204,13 +204,13 @@ export default function LandingPage() {
           icon: Mic,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/ai-virtual-assistant-conceptual-design-r-1777483044796-b0ab6d9e.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/ai-virtual-assistant-conceptual-design-r-1777483044796-b0ab6d9e.png?_wi=2",
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/ai-virtual-assistant-conceptual-design-r-1777483086810-04d6cf7c.png",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png?_wi=3",
           imageAlt: "Web development interface, clean code blocks, responsive layouts with glowing blue UI highlights. Pr",
         },
         {
@@ -219,13 +219,13 @@ export default function LandingPage() {
           icon: Calendar,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/automation-dashboard-with-gear-icons-and-1777483052398-010695db.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/automation-dashboard-with-gear-icons-and-1777483052398-010695db.png?_wi=2",
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/automation-dashboard-with-gear-icons-and-1777483097219-0b3ab598.png",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/futuristic-contact-interface-with-neural-1777483060460-75337377.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/futuristic-contact-interface-with-neural-1777483060460-75337377.png?_wi=1",
           imageAlt: "Web development interface, clean code blocks, responsive layouts with glowing blue UI highlights. Pr",
         },
       ]}
@@ -329,7 +329,7 @@ export default function LandingPage() {
       title="Frequently Asked Questions"
       description="Quick answers to common questions about our services."
       faqsAnimation="slide-up"
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/professional-ai-development-team-in-a-mo-1777483004514-9c9dfdf2.png?_wi=4"
     />
   </div>
 
@@ -354,7 +354,7 @@ export default function LandingPage() {
         name: "message",
         placeholder: "Tell us about your project",
       }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/futuristic-contact-interface-with-neural-1777483060460-75337377.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/futuristic-contact-interface-with-neural-1777483060460-75337377.png?_wi=2"
       buttonText="Submit Inquiry"
     />
   </div>
