@@ -220,6 +220,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactSplitForm
       useInvertedBackground={false}
+      tag="Request a Consultation"
       title="Contact Hux Development"
       description="Ready to scale? Email us at huxdevelopment@gmail.com or call us at 7802017447."
       inputs={[
