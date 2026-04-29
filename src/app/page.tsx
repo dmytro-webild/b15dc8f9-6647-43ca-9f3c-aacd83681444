@@ -68,7 +68,7 @@ export default function LandingPage() {
       ]}
       buttons={[
         {
-          text: "Get Started",          href: "#contact"},
+          text: "Get Your Custom AI Plan",          href: "#contact"},
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D2aalp56LQAfbkSPE9Lx3LIx0l/a-futuristic-ai-powered-interface-showin-1777482995825-b778358c.png?_wi=2"
       mediaAnimation="blur-reveal"
