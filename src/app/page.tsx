@@ -202,7 +202,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",          title: "How fast can you build?",          content: "It takes one week to build and launch your new website."},
+          id: "1",          title: "How fast can you build?",          content: "It takes one to two weeks to build and launch your new website."},
         {
           id: "2",          title: "Is the AI reliable?",          content: "Yes, our systems are rigorously tested for 99.9% uptime."},
         {
