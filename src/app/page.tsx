@@ -207,6 +207,8 @@ export default function LandingPage() {
           id: "2",          title: "Is the AI reliable?",          content: "Yes, our systems are rigorously tested for 99.9% uptime."},
         {
           id: "3",          title: "Do you provide support?",          content: "We provide dedicated maintenance packages for all clients."},
+        {
+          id: "4",          title: "How do you handle data security?",          content: "We prioritize privacy with end-to-end encryption and strict data handling protocols compliant with industry standards."},
       ]}
       title="Frequently Asked Questions"
       description="Quick answers to common questions about our services."
