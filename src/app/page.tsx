@@ -108,7 +108,7 @@ export default function LandingPage() {
         {
           value: "25",          title: "Projects"},
         {
-          value: "20+",          title: "Clients"},
+          value: "20+",          title: "Solutions delivered"},
         {
           value: "20+",          title: "Developers"},
       ]}
