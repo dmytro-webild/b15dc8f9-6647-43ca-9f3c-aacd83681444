@@ -47,7 +47,7 @@ export default function LandingPage() {
       <HeroBillboardTestimonial
       background={{
         variant: "radial-gradient"}}
-      title="Automate Your Business & Scale Faster with Intelligent AI Solutions"
+      title="Double Your Leads with AI-Powered Scheduling and Custom Web Solutions"
       description="Hux Development builds intelligent solutions including custom web platforms, AI receptionists, and automated appointment setters for your growing business."
       testimonials={[
         {
