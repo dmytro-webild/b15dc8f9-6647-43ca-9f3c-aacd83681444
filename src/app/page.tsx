@@ -202,7 +202,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",          title: "How fast can you build?",          content: "Most projects are completed within 4-8 weeks."},
+          id: "1",          title: "How fast can you build?",          content: "It takes one week to build and launch your new website."},
         {
           id: "2",          title: "Is the AI reliable?",          content: "Yes, our systems are rigorously tested for 99.9% uptime."},
         {
@@ -219,7 +219,7 @@ export default function LandingPage() {
       <ContactSplitForm
       useInvertedBackground={false}
       title="Contact Hux Development"
-      description="Ready to scale? Email us at huxdevelopment@gmail.com or call us at 70201-7447."
+      description="Ready to scale? Email us at huxdevelopment@gmail.com or call us at 7802017447."
       inputs={[
         {
           name: "name",          type: "text",          placeholder: "Your Name"},
