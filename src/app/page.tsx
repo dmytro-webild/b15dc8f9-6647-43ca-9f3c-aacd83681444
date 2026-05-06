@@ -10,7 +10,6 @@ import HeroBillboardTestimonial from '@/components/sections/hero/HeroBillboardTe
 import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
 import { Calendar, Code, Mic } from "lucide-react";
 
 export default function LandingPage() {
@@ -165,34 +164,6 @@ export default function LandingPage() {
         "TechNode",        "Innov8",        "FutureStream",        "DataStream",        "AIWorks",        "SkylineOps",        "NexusGlobal"]}
       title="Trusted by Growing Businesses"
       description="We are proud to partner with forward-thinking enterprises."
-    />
-  </div>
-
-  <div id="testimonials" data-section="testimonials">
-      <TestimonialCardThirteen
-      animationType="slide-up"
-      textboxLayout="default"
-      useInvertedBackground={false}
-      testimonials={[
-        {
-          id: "1",          name: "Sarah Miller",          handle: "@sarah",          testimonial: "Excellent service and deep expertise.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-with-tablet-pc_1262-1044.jpg"},
-        {
-          id: "2",          name: "James Lee",          handle: "@james",          testimonial: "Increased efficiency by 40% immediately.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-stylish-woman-posing-fashionable-outfit_23-2149021814.jpg"},
-        {
-          id: "3",          name: "Elena Ross",          handle: "@elena",          testimonial: "Their AI receptionist is extremely professional.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-executive-looking-information_1098-2091.jpg"},
-        {
-          id: "4",          name: "Mark Owen",          handle: "@mark",          testimonial: "Highly reliable and innovative dev team.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/video-editor-worker-standing-front-camera-smiling-working-creative-agency-office-holding-la_482257-3426.jpg"},
-        {
-          id: "5",          name: "Linda Wu",          handle: "@linda",          testimonial: "Best tech partner I've worked with.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-handsome-middle-aged-business-leader_1262-4822.jpg"},
-      ]}
-      showRating={true}
-      title="Client Success"
-      description="Real results from our happy partners."
     />
   </div>
 
